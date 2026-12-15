@@ -1,5 +1,7 @@
 # Gnomon
 
+[![Spark](https://spark.entire.vc/badges/bitsinfra-gnomon/spark.svg?style=flat&theme=orange&metric=none)](https://spark.entire.vc/mcps/bitsinfra-gnomon?utm_source=github&utm_medium=readme&utm_campaign=badge&utm_content=flat-orange-none)
+
 **Git for Postgres data, built for agents.** Give an agent its own branch of your real database,
 as nothing more than a connection string. See every field it changed, merge it into main when it's
 right, and undo it if it wasn't.
